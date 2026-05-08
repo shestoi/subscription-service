@@ -1,0 +1,7 @@
+.git
+.idea
+.vscode
+.env
+tmp
+bin
+coverage.out
